@@ -1,5 +1,5 @@
 # 🚀 link-belajar
-Kumpulan link untuk dipelajari olehku
+Kumpulan link belajar untuk dipelajari olehku pribadi
 
 > **Format:** `Ilmu | Judul Playlist`
 ---
